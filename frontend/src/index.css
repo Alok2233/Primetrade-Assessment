@@ -1,0 +1,63 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-background text-foreground;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply bg-primary text-primary-foreground px-4 py-2 rounded-lg hover:opacity-90 transition-all disabled:opacity-50 disabled:cursor-not-allowed font-medium;
+  }
+  
+  .btn-secondary {
+    @apply bg-muted text-foreground px-4 py-2 rounded-lg hover:bg-muted/80 transition-all font-medium;
+  }
+  
+  .btn-ghost {
+    @apply hover:bg-muted px-4 py-2 rounded-lg transition-all;
+  }
+  
+  .btn-danger {
+    @apply bg-red-500 text-white px-3 py-1.5 rounded-lg hover:bg-red-600 transition-all text-sm font-medium;
+  }
+  
+  .input-field {
+    @apply w-full px-4 py-2.5 border border-border rounded-lg focus:outline-none focus:ring-2 focus:ring-primary focus:border-transparent bg-white transition-all;
+  }
+  
+  .card {
+    @apply bg-white rounded-lg border border-border p-6 shadow-sm hover:shadow-md transition-shadow;
+  }
+  
+  .stat-card {
+    @apply bg-white rounded-lg border border-border p-6 shadow-sm;
+  }
+  
+  .sidebar-item {
+    @apply flex items-center gap-3 px-4 py-3 rounded-lg transition-all cursor-pointer;
+  }
+  
+  .sidebar-item-active {
+    @apply bg-primary text-white;
+  }
+  
+  .sidebar-item-inactive {
+    @apply text-gray-400 hover:bg-gray-800 hover:text-white;
+  }
+  
+  .status-badge {
+    @apply px-3 py-1 rounded-full text-xs font-semibold uppercase tracking-wide;
+  }
+  
+  .status-pending {
+    @apply bg-orange-50 text-warning border border-orange-200;
+  }
+  
+  .status-completed {
+    @apply bg-green-50 text-success border border-green-200;
+  }
+}
